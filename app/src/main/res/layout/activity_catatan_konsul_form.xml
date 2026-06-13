@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Catatan Hasil Konsultasi"
+                android:textColor="@color/main_cyan"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="24dp"
+                android:background="#D1D1D1" />
+
+            <!-- Pilih Pasien (Nama + ID) -->
+            <TextView
+                android:id="@+id/tv_form_title_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pilih Sesi Konsultasi*"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <AutoCompleteTextView
+                android:id="@+id/ac_jadwal_catatan"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:hint="Ketik nama pasien atau tanggal..."
+                android:paddingHorizontal="12dp"
+                android:completionThreshold="1"
+                android:textSize="14sp" />
+
+            <!-- Diagnosis / Catatan Medis -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hasil Diagnosis / Catatan Medis*"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/et_diagnosis"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:gravity="top"
+                android:hint="Tuliskan hasil konsultasi, diagnosis, atau perkembangan pasien di sini..."
+                android:inputType="textMultiLine"
+                android:padding="12dp"
+                android:textSize="14sp" />
+
+            <!-- Rekomendasi / Tindakan -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rekomendasi / Tindakan Lanjut"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/et_rekomendasi"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="32dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:gravity="top"
+                android:hint="Contoh: Terapi kognitif minggu depan, atau rujukan obat."
+                android:inputType="textMultiLine"
+                android:padding="12dp"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btn_simpan_catatan"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:backgroundTint="@color/main_cyan"
+                android:text="Simpan Catatan Medis"
+                android:textAllCaps="false"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:cornerRadius="8dp" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</ScrollView>

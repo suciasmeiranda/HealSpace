@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/tv_form_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Form Data Psikolog"
+                android:textColor="@color/main_cyan"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="24dp"
+                android:background="#D1D1D1" />
+
+            <!-- Psikolog ID -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Psikolog ID*"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/et_psikolog_id"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:paddingHorizontal="12dp"
+                android:hint="Masukkan nomor izin praktek" />
+
+            <!-- Nama Lengkap -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nama Lengkap*"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/et_nama_psikolog"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:paddingHorizontal="12dp"
+                android:inputType="textPersonName" />
+
+            <!-- Spesialisasi -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Spesialisasi*"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/et_spesialisasi"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:paddingHorizontal="12dp"
+                android:hint="Contoh: Psikolog Klinis Dewasa" />
+
+            <!-- Harga per Kunjungan -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Harga per Kunjungan*"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/et_harga"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:paddingHorizontal="12dp"
+                android:inputType="number"
+                android:hint="Rp" />
+
+            <!-- Jadwal Kunjungan -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jadwal Kunjungan*"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <Spinner
+                    android:id="@+id/sp_hari_mulai"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_edit_text_form"
+                    android:paddingHorizontal="4dp" />
+
+                <Spinner
+                    android:id="@+id/sp_hari_selesai"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_edit_text_form"
+                    android:paddingHorizontal="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <TextView
+                    android:id="@+id/tv_jam_mulai"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_edit_text_form"
+                    android:gravity="center"
+                    android:hint="Jam Mulai"
+                    android:textColor="@color/black" />
+
+                <TextView
+                    android:id="@+id/tv_jam_selesai"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_edit_text_form"
+                    android:gravity="center"
+                    android:hint="Jam Selesai"
+                    android:textColor="@color/black" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_preview_jadwal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="32dp"
+                android:text="Preview: -"
+                android:textColor="#757575"
+                android:textSize="12sp" />
+
+            <!-- Button Simpan -->
+            <Button
+                android:id="@+id/btn_simpan_psikolog"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:backgroundTint="@color/main_cyan"
+                android:text="Simpan Data"
+                android:textAllCaps="false"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:cornerRadius="8dp" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</ScrollView>

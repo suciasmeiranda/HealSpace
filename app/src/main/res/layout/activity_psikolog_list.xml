@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F8F9FA">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data Psikolog Terdaftar"
+        android:gravity="center"
+        android:textSize="22sp"
+        android:textColor="@color/main_cyan"
+        android:textStyle="bold"
+        android:paddingBottom="16dp" />
+
+    <Button
+        android:id="@+id/btn_tambah_psikolog"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="+ Tambah Psikolog Baru"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/main_cyan"
+        android:textColor="@color/white"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/sv_search_psikolog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_edit_text_form"
+        app:iconifiedByDefault="false"
+        app:queryHint="Cari nama psikolog..." />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_psikolog"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="80dp"
+        android:scrollbars="vertical" />
+
+</LinearLayout>

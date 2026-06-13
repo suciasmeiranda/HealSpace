@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:id="@+id/layout_invoice_print"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:src="@drawable/logo_heal_space" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="HEAL SPACE"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Official Consultation Invoice"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_marginTop="24dp"
+            android:background="@color/black" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+            <TextView android:id="@+id/inv_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="INV #0001" android:textStyle="bold" />
+            <TextView android:id="@+id/inv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:text="2025-05-22" />
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="BILLED TO:"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/inv_patient_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Patient Name"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:stretchColumns="1">
+
+            <TableRow android:background="#F5F5F5" android:padding="1dp">
+                <TextView android:text="Description" android:textStyle="bold" />
+
+                <TextView
+                    android:gravity="center"
+                    android:text="Amount"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow android:padding="1dp">
+                <TextView android:id="@+id/inv_desc" android:text="Consultation with Dr. Psikolog" />
+
+                <TextView
+                    android:id="@+id/inv_amount"
+                    android:gravity="center"
+                    android:text="Rp 150.000" />
+            </TableRow>
+
+        </TableLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:background="#D1D1D1" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="8dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TOTAL" android:textSize="18sp" android:textStyle="bold" />
+            <TextView android:id="@+id/inv_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:text="Rp 150.000" android:textColor="@color/main_cyan" android:textSize="18sp" android:textStyle="bold" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/inv_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center"
+            android:text="STATUS: UNPAID"
+            android:textColor="#D32F2F"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_print_invoice"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="48dp"
+            android:text="Print / Save PDF"
+            android:textAllCaps="false"
+            app:backgroundTint="@color/main_cyan"
+            app:cornerRadius="12dp"
+            app:icon="@android:drawable/ic_menu_save" />
+
+    </LinearLayout>
+</ScrollView>

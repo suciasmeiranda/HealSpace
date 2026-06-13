@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Heal Space</string>
+    <string name="welcome_tagline">Temukan Kedamaian dan Ketenangan Bersama Kami</string>
+    <string name="get_started">Mulai Konsultasi</string>
+    <string name="logo_description">Heal Space Logo</string>
+    <string name="sign_in">Log in</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="hint_username">Masukkan username</string>
+    <string name="hint_password">Masukkan password</string>
+    <string name="copyright">© 2026 Heal Space by Glowgetters</string>
+</resources>

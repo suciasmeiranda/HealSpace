@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_pasien"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Rekap Data Pasien" />
+        <item
+            android:id="@+id/nav_psikolog"
+            android:icon="@android:drawable/ic_menu_send"
+            android:title="Rekap Data Psikolog" />
+        <item
+            android:id="@+id/nav_konsultasi"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Rekap Data Booking" />
+        <item
+            android:id="@+id/nav_invoice"
+            android:icon="@android:drawable/ic_menu_save"
+            android:title="Invoice" />
+        <item
+            android:id="@+id/nav_catatan_konsul"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="Catatan Konsul" />
+    </group>
+
+    <item android:title="Lainnya">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="Logout" />
+        </menu>
+    </item>
+</menu>

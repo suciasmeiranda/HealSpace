@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Form Booking Konsultasi"
+                android:textColor="@color/main_cyan"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="24dp"
+                android:background="#D1D1D1" />
+
+            <!-- Booking ID -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ID Booking (Auto)"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/et_konsultasi_id"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:enabled="false"
+                android:focusable="false"
+                android:paddingHorizontal="12dp"
+                android:textColor="#757575" />
+
+            <!-- Pilih Pasien -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cari Pasien (Ketik Nama)*"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <AutoCompleteTextView
+                android:id="@+id/ac_pasien"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:hint="Ketik nama pasien..."
+                android:paddingHorizontal="12dp"
+                android:completionThreshold="1"
+                android:textSize="14sp" />
+
+            <!-- Pilih Psikolog -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cari Psikolog (Ketik Nama)*"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <AutoCompleteTextView
+                android:id="@+id/ac_psikolog"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:hint="Ketik nama psikolog..."
+                android:paddingHorizontal="12dp"
+                android:completionThreshold="1"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tv_jadwal_psikolog_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="16dp"
+                android:text="Jadwal: -"
+                android:textColor="@color/main_cyan"
+                android:textSize="12sp"
+                android:textStyle="italic"
+                android:visibility="gone" />
+
+            <!-- Tanggal & Jam -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:baselineAligned="false"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tanggal*"
+                        android:textColor="@color/main_cyan"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tv_tanggal_konsul"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_edit_text_form"
+                        android:gravity="center_vertical"
+                        android:hint="Pilih Tanggal"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Jam*"
+                        android:textColor="@color/main_cyan"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tv_jam_konsul"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_edit_text_form"
+                        android:gravity="center_vertical"
+                        android:hint="Pilih Jam"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Keluhan / Catatan Awal -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Keluhan / Catatan Awal*"
+                android:textColor="@color/main_cyan"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/et_keluhan"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="32dp"
+                android:background="@drawable/bg_edit_text_form"
+                android:gravity="top"
+                android:hint="Tuliskan alasan konsultasi atau keluhan pasien di sini..."
+                android:inputType="textMultiLine"
+                android:padding="12dp"
+                android:textSize="14sp" />
+
+            <!-- Button Simpan -->
+            <Button
+                android:id="@+id/btn_simpan_konsultasi"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:backgroundTint="@color/main_cyan"
+                android:text="Buat Jadwal Konsultasi"
+                android:textAllCaps="false"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:cornerRadius="8dp" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</ScrollView>
