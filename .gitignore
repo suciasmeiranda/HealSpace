@@ -14,3 +14,5 @@
 .cxx
 local.properties
 /backend
+/heal_space
+/heal_space.sql
