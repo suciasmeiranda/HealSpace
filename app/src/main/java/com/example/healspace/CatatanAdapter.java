@@ -35,14 +35,25 @@ public class CatatanAdapter extends RecyclerView.Adapter<CatatanAdapter.CatatanV
 
     public void updateData(List<KonsultasiRequest> newList) {
         this.catatanList = newList;
+        this.catatanListFull.clear();
+        if (newList != null) {
+            this.catatanListFull.addAll(newList);
+        }
         notifyDataSetChanged();
     }
 
     public void filter(String text) {
         List<KonsultasiRequest> filteredList = new ArrayList<>();
-        for (KonsultasiRequest item : catatanListFull) {
-            if (item.getNamaPasien().toLowerCase().contains(text.toLowerCase())) {
-                filteredList.add(item);
+        if (text == null || text.trim().isEmpty()) {
+            filteredList.addAll(catatanListFull);
+        } else {
+            String query = text.toLowerCase().trim();
+            for (KonsultasiRequest item : catatanListFull) {
+                if ((item.getNamaPasien() != null && item.getNamaPasien().toLowerCase().contains(query)) ||
+                    (item.getPasienId() != null && item.getPasienId().toLowerCase().contains(query)) ||
+                    (item.getDiagnosis() != null && item.getDiagnosis().toLowerCase().contains(query))) {
+                    filteredList.add(item);
+                }
             }
         }
         catatanList = filteredList;

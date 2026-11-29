@@ -40,6 +40,23 @@ public class InvoiceAdapter extends RecyclerView.Adapter<InvoiceAdapter.InvoiceV
         notifyDataSetChanged();
     }
 
+    public void filter(String query) {
+        invoiceList.clear();
+        if (query.isEmpty()) {
+            invoiceList.addAll(invoiceListFull);
+        } else {
+            String filterPattern = query.toLowerCase().trim();
+            for (InvoiceRequest item : invoiceListFull) {
+                if ((item.getNamaPasien() != null && item.getNamaPasien().toLowerCase().contains(filterPattern)) ||
+                    (String.valueOf(item.getInvoiceId())).contains(filterPattern) ||
+                    (item.getStatusBayar() != null && item.getStatusBayar().toLowerCase().contains(filterPattern))) {
+                    invoiceList.add(item);
+                }
+            }
+        }
+        notifyDataSetChanged();
+    }
+
     @NonNull
     @Override
     public InvoiceViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {

@@ -4,7 +4,6 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.widget.ImageView;
 import android.widget.TextView;
-import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 public class PsikologDashboardActivity extends AppCompatActivity {
@@ -42,7 +41,9 @@ public class PsikologDashboardActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        findViewById(R.id.card_jadwal_psikolog).setOnClickListener(v -> 
-            Toast.makeText(this, "Fitur Jadwal akan segera hadir", Toast.LENGTH_SHORT).show());
+        findViewById(R.id.card_jadwal_psikolog).setOnClickListener(v -> {
+            Intent intent = new Intent(this, BookingListActivity.class);
+            startActivity(intent);
+        });
     }
 }

@@ -37,7 +37,7 @@ public class InvoiceListActivity extends AppCompatActivity {
 
             @Override
             public boolean onQueryTextChange(String newText) {
-                // Future implementation for filtering if needed
+                adapter.filter(newText);
                 return true;
             }
         });
@@ -60,5 +60,11 @@ public class InvoiceListActivity extends AppCompatActivity {
                 Log.e("InvoiceList", "Error: " + t.getMessage());
             }
         });
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        loadInvoices();
     }
 }
